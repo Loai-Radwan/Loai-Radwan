@@ -4,7 +4,7 @@
 
 I'm a **self-taught front-end developer** focused on building **responsive**, **interactive**, and **visually engaging** websites. At just **17 years old**, I'm already creating web projects using:
 
-- **HTML**, **CSS**, **JavaScript** , **Python**
+- **HTML**, **CSS**, **JavaScript** 
 - **React**, **Tailwind CSS**, **Bootstrap**, **Sass**, **jQuery** 
 
 ---
