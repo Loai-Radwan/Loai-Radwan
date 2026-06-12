@@ -41,7 +41,7 @@ I spend time improving my skills through:
 
 ### 🌐 Let's Connect
 
-- 📫 **Email**: loairalshujaa@gmail.com  
+- 📫 **Email**: loaialshujaa3@gmail.com  
 - 💼 **LinkedIn**: [Loai Radwan on LinkedIn](https://www.linkedin.com/in/loai-alshujaa-a81997363/)
 - 🗂️ **Portfolio**: [loai-radwan.github.io/profile](https://loai-radwan.github.io/profile/)
 
