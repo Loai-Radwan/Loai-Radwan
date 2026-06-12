@@ -42,7 +42,7 @@ I spend time improving my skills through:
 ### 🌐 Let's Connect
 
 - 📫 **Email**: loaialshujaa3@gmail.com  
-- 💼 **LinkedIn**: [Loai Radwan on LinkedIn](https://www.linkedin.com/in/loai-alshujaa-a81997363/)
+- 💼 **LinkedIn**: [Loai Alshujaa on LinkedIn](https://www.linkedin.com/in/loai-alshujaa)
 - 🗂️ **Portfolio**: [loai-radwan.github.io/profile](https://loai-radwan.github.io/profile/)
 
 ---
